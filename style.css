@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+:root{--bg:#08090d;--card:#12151c;--line:#2b303c;--text:#f5f6f8;--muted:#9da3ae;--accent:#baff45}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#1b1f2b,#08090d 52%);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.015) 1px,transparent 1px);background-size:40px 40px}
+.app{width:min(720px,92vw);min-height:100vh;margin:auto;display:flex;align-items:center;padding:40px 0}
+.screen{display:none;width:100%;animation:fade .4s ease}.screen.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+h1{font-size:clamp(42px,8vw,70px);line-height:.98;letter-spacing:-3px;margin:0 0 18px;font-weight:850}
+h1 span,.tag,#timer,.spinner{color:var(--accent)}
+.badge{display:inline-block;border:1px solid #3a404d;border-radius:99px;padding:8px 13px;font-size:10px;font-weight:900;letter-spacing:1.5px;margin-bottom:20px}
+.lead{font-size:18px;line-height:1.5;color:#c7cad1}
+.card,.profile{background:linear-gradient(145deg,#181c25,#101218);border:1px solid var(--line);border-radius:23px;padding:27px}
+.intro-card{margin:25px 0 20px}.big-time{font-size:48px;font-weight:900;color:var(--accent)}
+.card p{color:var(--muted);font-size:14px}
+.primary{width:100%;border:0;border-radius:14px;padding:18px;background:var(--accent);color:#08090d;font-weight:900;letter-spacing:.7px;cursor:pointer;font-size:14px;transition:.18s}
+.primary:hover{transform:translateY(-2px);filter:brightness(1.04)}.primary b{float:right;font-size:19px}
+.note{text-align:center;color:#626976;font-size:10px}.top{display:flex;justify-content:space-between;align-items:center}
+.top small{display:block;color:#69707d;font-size:9px;letter-spacing:1.5px}.top b{font-size:15px}
+#timer{font-size:25px;font-weight:900;font-variant-numeric:tabular-nums}.bar{height:4px;background:#252a34;border-radius:99px;margin:14px 0 45px}.bar i{display:block;height:100%;background:var(--accent);width:25%;transition:.25s}
+.tag{font-size:10px;font-weight:900;letter-spacing:2px;margin-bottom:13px}.question h2{font-size:clamp(30px,5vw,43px);line-height:1.05;letter-spacing:-1.5px;margin:0 0 14px}.question>p{color:#b7bbc4;line-height:1.55;margin-bottom:24px}
+.answers{display:grid;gap:10px}.answer{display:flex;gap:14px;width:100%;text-align:left;background:#10131a;color:#f3f4f6;border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;font-size:14px;line-height:1.4;transition:.15s}
+.answer:hover{background:#191d25;border-color:#656c78;transform:translateX(2px)}.letter{width:30px;height:30px;flex:0 0 30px;background:#252a34;border-radius:8px;display:grid;place-items:center;font-weight:900}
+.center{text-align:center}.spinner{font-size:70px;animation:spin 1.5s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.analysis{text-align:left;margin:25px 0}.analysis p{margin:10px 0}.loading{height:5px;background:#252a34;border-radius:99px;overflow:hidden}.loading i{display:block;height:100%;width:20%;background:var(--accent);animation:load 2.4s forwards}@keyframes load{to{width:100%}}
+.muted{color:var(--muted);font-size:14px}.profile{text-align:center;margin:10px 0 13px}.emoji{font-size:25px;color:var(--accent)}.profile h1{font-size:clamp(35px,7vw,55px);margin:8px 0}.profile>p{color:#aeb3bd;line-height:1.5}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}.scores div{background:#0b0d12;border:1px solid #252a34;border-radius:11px;padding:12px}.scores small,.insight small{display:block;color:#6f7581;text-transform:uppercase;font-size:8px;letter-spacing:1px}.scores b{font-size:20px}
+.insight-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}.insight{background:#11141a;border:1px solid var(--line);border-radius:13px;padding:14px}.insight strong{display:block;margin-top:6px;font-size:14px}
+.mystery{display:flex;gap:14px;background:#12151c;border:1px dashed #454b59;border-radius:16px;padding:17px;margin-bottom:17px}.lock{font-size:22px}.mystery h3{font-size:15px;margin:0 0 5px}.mystery p{font-size:12px;color:#9298a4;line-height:1.45;margin:0 0 6px}.mystery strong{font-size:11px}
+@media(max-width:520px){h1{letter-spacing:-2px}.app{padding:25px 0}.scores b{font-size:17px}}

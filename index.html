@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="30 Seconds — 4 decisions reveal your hidden decision pattern.">
+<title>30 Seconds — Your Decision Profile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+
+<section id="intro" class="screen active">
+  <div class="badge">THE 30-SECOND TEST</div>
+  <h1>30 SECONDS.<br><span>ONE HIDDEN PATTERN.</span></h1>
+  <p class="lead">Four decisions. No right answers. Your choices reveal how you tend to approach uncertainty, action and change.</p>
+  <div class="card intro-card">
+    <div class="big-time">00:30</div>
+    <p>Don't try to choose the answer that sounds best.</p>
+    <strong>Choose what you would actually do.</strong>
+  </div>
+  <button class="primary" onclick="startTest()">START THE TEST <b>→</b></button>
+  <p class="note">For entertainment and self-reflection. Not a clinical or scientifically validated psychological assessment.</p>
+</section>
+
+<section id="quiz" class="screen">
+  <div class="top">
+    <div><small>DECISION</small><b id="num">1 / 4</b></div>
+    <div id="timer">00:30</div>
+  </div>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="question">
+    <div id="tag" class="tag"></div>
+    <h2 id="title"></h2>
+    <p id="text"></p>
+    <div id="answers" class="answers"></div>
+  </div>
+</section>
+
+<section id="analysis" class="screen center">
+  <div class="spinner">◌</div>
+  <div class="badge">PATTERN ANALYSIS</div>
+  <h1>Reading your<br><span>decision pattern...</span></h1>
+  <div class="card analysis">
+    <p>✓ Comparing your four decisions</p>
+    <p>✓ Mapping hidden traits</p>
+    <p>✓ Looking for consistency</p>
+    <p>✓ Checking for contradictions</p>
+  </div>
+  <div class="loading"><i></i></div>
+</section>
+
+<section id="result" class="screen">
+  <div class="badge">YOUR DOMINANT PROFILE</div>
+  <p class="muted">Your answers point most strongly toward:</p>
+
+  <div class="profile">
+    <div id="emoji" class="emoji">◆</div>
+    <h1 id="profile"></h1>
+    <p id="tagline"></p>
+
+    <div class="scores">
+      <div><small>Action</small><b id="action">--%</b></div>
+      <div><small>Adaptability</small><b id="adapt">--%</b></div>
+      <div><small>Resilience</small><b id="resilience">--%</b></div>
+    </div>
+  </div>
+
+  <div class="insight-grid">
+    <div class="insight"><small>BIGGEST ADVANTAGE</small><strong id="advantage">—</strong></div>
+    <div class="insight"><small>POSSIBLE BLIND SPOT</small><strong id="blindspot">—</strong></div>
+  </div>
+
+  <div class="mystery">
+    <div class="lock">🔒</div>
+    <div>
+      <h3>Something in your answers doesn't completely fit.</h3>
+      <p id="tease">We detected a contradiction between two parts of your decision pattern.</p>
+      <strong>One decision stands out.</strong>
+    </div>
+  </div>
+
+  <button class="primary" onclick="unlockProfile()">REVEAL MY COMPLETE PROFILE <b>→</b></button>
+  <p class="note">Your result is generated from your answers for entertainment and self-reflection.</p>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
